@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+outputs/
+scorer_results/
+model.joblib
+data/train-test.csv
+data/validation.csv
+data/validation-predictions-template.csv
+.DS_Store
